@@ -135,21 +135,99 @@ section {
 }
 .prices{
     display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 100px;
+    margin-top: 20px;
 }
-.list-items{
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  gap: 24px;
-  max-width: 1100px;
-  margin-left: 20px;
-  margin-right: 20px;
-  border-radius: 15px;
-  text-align: left;
-
+.std-head{
+    margin-top: 20px;
+    text-align: left;
+    margin-left: 15px;
+}
+.standard{
   background-color: white;
   border: 1px solid #dce8f8;
   border-radius: 12px;
-  display: flex;
-  flex-direction: column;
+  max-width: 250px;
+}
+.list-items1{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+  font-size: small;
+}
+.btn-1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 8px 70px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #2563EB;
+    border-color:#2563EB;
+    cursor: pointer;
+}
+
+.pro{
+  background-color: #0D1B2A;
+  border: 1px solid #0D1B2A;
+  border-radius: 12px;
+  max-width: 250px;
+}
+.list-items2{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+  font-size: small;
+  color: aliceblue;
+}
+.btn-2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #2563EB;
+    padding: 8px 70px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: white;
+    border-color: #2563EB;
+    cursor: pointer;
+}
+
+.team{
+  background-color: white;
+  border: 1px solid #dce8f8;
+  border-radius: 12px;
+  max-width: 250px;
+}
+.list-items3{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+  font-size: small;
+}
+.btn-3{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 8px 70px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #2563EB;
+    border-color:#2563EB;
+    cursor: pointer;
 }

@@ -1,7 +1,7 @@
 echo "# first_assignment" >> README.md
 git init
 git add README.md
-git commit -m "second commit"
+git commit -m "Third commit"
 git branch -M main
 git remote add origin https://github.com/ratul-1820/first_assignment.git
 git push -u origin main
