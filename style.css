@@ -231,3 +231,35 @@ section {
     border-color:#2563EB;
     cursor: pointer;
 }
+
+/* Footer Start */
+.footer-parent{
+    margin-top: 20px;
+    background-color: #0D1B2A;
+    padding: 60px;
+}
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 100px;
+}
+.footer-logo{
+    font-size: 30px;
+}
+.icons{
+    gap: 100px;
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-left: 500px;
+}
+.copyright{
+    margin-top: 10px;
+    text-align: center;
+    color: #dce8f8;
+}
+.footer-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+}
